@@ -1,0 +1,17 @@
+{
+  "name": "pi-simplify",
+  "version": "0.1.0",
+  "description": "Automatic simplification review after source edits in pi. No slash command.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "scripts": {
+    "test": "node test/e2e.ts"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.82.0"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
